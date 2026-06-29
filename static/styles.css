@@ -1,0 +1,83 @@
+body {
+  background-color: lightcyan;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background-color: pink;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+}
+
+h1 {
+  color: #333333;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #007acc;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #005999;
+}
+
+.start-button {
+  background-color: white;
+  color: aquamarine;
+  border: none;
+  height: 36px;
+  border-radius: 15px;
+  width: 105px;
+}
+
+.about-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: transparent;
+  padding: 16px;
+  font-weight: bold;
+  font-size: larger;
+  cursor: pointer;
+  border: none;
+}
+
+.regOrSign-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  padding: 16px;
+  font-weight: bold;
+  font-size: larger;
+  cursor: pointer;
+  border: none;
+}
+
+.streak-button {
+  position: absolute;
+  top: 16px;
+  right: 200px;
+  background: transparent;
+  padding: 16px;
+  font-weight: bold;
+  font-size: larger;
+  cursor: pointer;
+  border: none;
+}/*# sourceMappingURL=styles.css.map */
