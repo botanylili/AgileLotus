@@ -80,4 +80,26 @@ h1 {
   font-size: larger;
   cursor: pointer;
   border: none;
-}/*# sourceMappingURL=styles.css.map */
+}
+
+/*# sourceMappingURL=styles.css.map */
+
+.header-controls {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.header-controls button,
+.header-controls a button {
+  display: inline-block;
+  /* Makes them sit side-by-side naturally */
+  white-space: nowrap;
+  /* Absolutely forces text to stay on one single line */
+  width: auto;
+  /* Allows button width to expand to fit the text perfectly */
+}

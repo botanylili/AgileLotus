@@ -10,8 +10,20 @@
 
 <body>
     <button class="about-button">About</button>
-    <button class="regOrSign-button">Register or Sign In </button>
-    <button class="streak-button">0🔥 </button>
+
+    <div class="header-controls">
+        {% if session.get('user_name') %}
+        <a href="{{url_for('logout')}}">
+            <button class="regOrSign-button">{{ session['user_name']}} (Log Out) </button>
+        </a>
+        {% else %}
+        <a href="{{url_for('login')}}">
+            <button class="regOrSign-button">Register or Sign In </button>
+        </a>
+        {% endif %}
+
+        <button class="streak-button">0🔥 </button>
+    </div>
 
     <div class="card">
         <h1>Welcome to AgileLotus</h1>
@@ -22,8 +34,7 @@
         </p>
         <h1>
             <button class="start-button">
-                <a href="https://www.google.com/imgres?q=your%20not%20my%20dad%20meme&imgurl=https%3A%2F%2Fi1.sndcdn.com%2Fartworks-000128398052-riccsa-t1080x1080.jpg&imgrefurl=https%3A%2F%2Fm.soundcloud.com%2Fquannyg424%2Fyou-not-my-dad-vine-remix-hazardthaproducer&docid=eJiacF8-8WVNsM&tbnid=LPqCC1yrkOtjsM&vet=12ahUKEwiWgcW5hq2VAxVCZTABHaY6EVkQnPAOegQIHhAA..i&w=1080&h=1080&hcb=2&ved=2ahUKEwiWgcW5hq2VAxVCZTABHaY6EVkQnPAOegQIHhAA"
-                    target="_blank">Lets
+                <a href="/questions" target="_blank">Lets
                     Start</a>
             </button>
         </h1>
